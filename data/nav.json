@@ -3047,6 +3047,11 @@
   {
     "date": "2026-12-09",
     "portfolio_nav": 184.5966,
-    "sensex_nav": 108.2498
+    "sensex_nav": 108.275
+  },
+  {
+    "date": "2026-12-10",
+    "portfolio_nav": 182.3802,
+    "sensex_nav": 107.5778
   }
 ]

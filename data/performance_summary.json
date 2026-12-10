@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "period": {
     "start": "2024-06-25",
-    "end": "2026-12-09",
-    "days": 897
+    "end": "2026-12-10",
+    "days": 898
   },
   "returns": {
-    "total_pct": 84.6,
-    "annualised_pct": 28.33,
-    "sensex_total": 8.25,
-    "sensex_ann": 3.28,
-    "alpha_total": 76.35,
-    "alpha_ann": 25.05
+    "total_pct": 82.38,
+    "annualised_pct": 27.67,
+    "sensex_total": 7.58,
+    "sensex_ann": 3.01,
+    "alpha_total": 74.8,
+    "alpha_ann": 24.66
   },
   "risk": {
-    "sharpe": 1.1049,
-    "sortino": 1.4228,
-    "treynor": 26.7,
-    "jensen_alpha": 24.6,
-    "info_ratio": 1.5702,
+    "sharpe": 1.0769,
+    "sortino": 1.3852,
+    "treynor": 25.87,
+    "jensen_alpha": 24.17,
+    "info_ratio": 1.5465,
     "tracking_error": 15.95,
-    "beta": 0.8363,
-    "correlation": 0.5767,
+    "beta": 0.8375,
+    "correlation": 0.5773,
     "max_drawdown_pct": 13.99,
     "drawdown_start": "2026-01-07",
     "drawdown_end": "2026-03-23",
