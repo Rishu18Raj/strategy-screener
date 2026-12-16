@@ -3063,5 +3063,15 @@
     "date": "2026-12-14",
     "portfolio_nav": 180.3136,
     "sensex_nav": 108.3904
+  },
+  {
+    "date": "2026-12-15",
+    "portfolio_nav": 180.337,
+    "sensex_nav": 108.3904
+  },
+  {
+    "date": "2026-12-16",
+    "portfolio_nav": 177.9768,
+    "sensex_nav": 107.0142
   }
 ]
