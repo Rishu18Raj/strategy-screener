@@ -3091,12 +3091,17 @@
   },
   {
     "date": "2026-12-22",
-    "portfolio_nav": 177.918,
-    "sensex_nav": 106.6932
+    "portfolio_nav": 176.8326,
+    "sensex_nav": 106.1215
   },
   {
     "date": "2026-12-23",
-    "portfolio_nav": 176.5324,
-    "sensex_nav": 106.1599
+    "portfolio_nav": 177.2598,
+    "sensex_nav": 106.2929
+  },
+  {
+    "date": "2026-12-24",
+    "portfolio_nav": 177.1547,
+    "sensex_nav": 105.4325
   }
 ]
