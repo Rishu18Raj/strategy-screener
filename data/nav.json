@@ -3116,12 +3116,17 @@
   },
   {
     "date": "2026-12-30",
-    "portfolio_nav": 173.8841,
+    "portfolio_nav": 173.162,
     "sensex_nav": 104.475
   },
   {
     "date": "2026-12-31",
-    "portfolio_nav": 174.1759,
-    "sensex_nav": 104.8299
+    "portfolio_nav": 175.3627,
+    "sensex_nav": 105.3754
+  },
+  {
+    "date": "2027-01-01",
+    "portfolio_nav": 176.0515,
+    "sensex_nav": 105.1719
   }
 ]
